@@ -1,0 +1,7 @@
+data/
+exports/application_train_cleaned.csv
+*.pbix.lock
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
