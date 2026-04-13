@@ -17,6 +17,7 @@ Analyzed 307,511 loan applications to identify borrower characteristics associat
 
 ## Project Structure
 
+```
 Australian_Mortgage_Default_Risk/
 ├── notebooks/
 │   ├── 01_eda_cleaning.ipynb
@@ -34,7 +35,8 @@ Australian_Mortgage_Default_Risk/
 │   ├── 03_income_employment.jpg
 │   └── 04_financial_leverage_risk.jpg
 └── dashboard/
-└── Australian_Consumer_Credit_Default_Risk.pbix
+    └── Australian_Consumer_Credit_Default_Risk.pbix
+```
 
 ---
 
