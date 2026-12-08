@@ -83,9 +83,9 @@ The model was scored on 61,503 applicants it never saw during training (a strati
 ## Files
 - `notebooks/01_eda_cleaning.ipynb`: data cleaning and EDA
 - `notebooks/02_analysis.ipynb`: default rate by borrower group
-- `notebooks/03_model.ipynb`: model exploration (logistic regression, XGBoost, SHAP). This earlier version includes gender and scores all rows; the final model is `powerbi/build_powerbi_data.py`.
-- `powerbi/build_powerbi_data.py`: final model (gender excluded, held-out test set) and the dashboard data workbook. Run it from the repo root with `python3 powerbi/build_powerbi_data.py`.
+- `notebooks/03_model.ipynb`: model walkthrough (logistic regression baseline, XGBoost, SHAP, risk tiers on the held-out test set; gender excluded)
+- `powerbi/build_powerbi_data.py`: the same model as a script, plus the dashboard data workbook. Run it from the repo root with `python3 powerbi/build_powerbi_data.py`.
 - `powerbi/credit_dashboard_data.xlsx`: dashboard tables (risk tiers, scored test set, risk drivers, SHAP importance, model metrics, notes)
 - `powerbi/credit_dashboard.pbix`: Power BI dashboard
 - `powerbi/credit_dashboard.pdf`: PDF export of the dashboard
-- `exports/`: summary tables and charts from the analysis notebooks
+- `exports/`: summary tables and charts from the notebooks, including `risk_segmented.csv` (scored test set)
